@@ -6,7 +6,7 @@
 
 ![GSP Peripherals](./resources/gsp_periph.jpg)
 
-<p align="center"><img src="../resources/ds_interfaces.jpg" alt="DS Interfaces" width="500"></p>
+<p align="center"><img src="./resources/ds_interfaces.jpg" alt="DS Interfaces" width="500"></p>
 
 The Guitar Sound Processing (GSP) is a multi-effect platform suited to stage performance, based on Electrosmith Daisy Seed. Its main highlights are:
 
