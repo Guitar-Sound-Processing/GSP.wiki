@@ -4,7 +4,7 @@
 
 ### 1. Overview
 
-![GSP Peripherals](https://github.com/Guitar-Sound-Processing/GSP/tree/main/resources/gsp_periph.jpg)
+![GSP Peripherals](https://raw.githubusercontent.com/Guitar-Sound-Processing/GSP/master/resources/gsp_periph.jpg)
 
 <p align="center"><img src="./resources/ds_interfaces.jpg" alt="DS Interfaces" width="500"></p>
 
