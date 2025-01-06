@@ -33,12 +33,9 @@ Not all the configuration or setup commands are rendered on Daisy Seed. In fact,
 
 GSP has several software modules. These modules can be selected to achieve a desired solution or configuration. For instance, there are modules to provide interpreted commands for chain configuration, or to print and to read console commands. The modules are grouped in
 
-  -	[Command Decoder (CD) modules](https://github.com/Guitar-Sound-Processing/GSP/blob/main/gsp_daisy/Commands.md)
-  -	GSP_ML - main loop
-  -	GSP_CC - control commands
-  -	GSP_PT - potentiometer modules
-  -	GSP_CH - chain configuration
+  -	[GSP Command Decoder](https://github.com/Guitar-Sound-Processing/GSP/blob/main/gsp_daisy/Commands.md)
+  -	GSP Main Loop
+  -	Action Potentiometer modules
+  -	Chain Profiles
 
-GSP_EM comprises all possible effects algorithms to be included in the chain. GSP_ML has the main loop that provides ADC readings and DAC writings, as well as initialization of software modules and hardware. 
-EM and ML modules run on Daisy Seed only. The following two (control commands and potentiometer) need part of software to run off DS. The last one runs off DS only. All modules will be described in proper documentation.
-
+The Command Decoder read and interpret user commands to setup the effects and chains. Main Loop comprises coding to all each effect in the chain. It has the main loop that provides ADC readings and DAC writings, as well as initialization of software modules and hardware. These two modules run on Daisy Seed only. Action Potentiometer and Chain Profiles runs off DS only. All modules will be described in proper documentation.
