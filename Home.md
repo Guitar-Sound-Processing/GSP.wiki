@@ -38,4 +38,4 @@ GSP has several software modules. These modules can be selected to achieve a des
   -	Action Potentiometer modules
   -	Chain Profiles
 
-The Command Decoder read and interpret user commands to setup the effects and chains. Main Loop comprises coding to each effect in the chain. It has the main loop that provides ADC readings and DAC writings, as well as initialization of software modules and hardware. These two modules run on Daisy Seed only. Action Potentiometer and Chain Profiles runs off DS only. All modules will be described in proper documentation.
+The Command Decoder read and interpret user commands to setup the effects and chains. Main Loop comprises coding to each effect in the chain. It has the main loop that provides ADC readings and DAC writings (from Daisy Seed libraries), as well as initialization of software modules and hardware. These two modules run on Daisy Seed only. Action Potentiometer and Chain Profiles runs off DS only. All modules will be described in proper documentation.
