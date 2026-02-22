@@ -13,7 +13,7 @@ The Guitar Sound Processing (GSP) is a multi-effect platform suited to stage per
   -	Chain sequences and setup stored in non-volatile memory
   -	Minimum lag time (latency)
   -	CD audio quality
-  -	Wireless support for pedal switching, volume and effect configuration
+  -	Wireless support for effect switchings, volume and configuration
 
 GSP can be configured by commands in ASCII format through serial lines or USB. To accomplish for the minimum lag time, all the effects process audio signal in real time. CD audio quality means that the adopted sampling rate is equal or greater than 44.1 kHz, which restricts the lag time to less than 0.03 ms. Wireless communication can be established by interfacing the Daisy Seed (DS) with any external device by serial line (UART), like [ESP32 WROVER or WROOM](https://www.espressif.com/en/products/socs/esp32) modules, or any [Arduino](https://www.arduino.cc/). These devices may also incorporate Blue Tooth, Wireless (IOT), and Flash SSD support for effect configuration storage. Additional peripherals can also be attached, like nRF24L01 modules, for example, to provide interfaces with expression pedals.
 
