@@ -34,7 +34,7 @@ Not all the configuration or setup commands are rendered on Daisy Seed. In fact,
 GSP has several software modules. These modules can be selected to achieve a desired solution or configuration. For instance, there are modules to provide interpreted commands for chain configuration, or to print and to read console commands. The modules are grouped in
 
   -	[GSP Command Decoder](https://github.com/Guitar-Sound-Processing/GSP/blob/main/gsp_daisy/Commands.md)
-  -	GSP Main Loop
+  -	[GSP Main Loop](https://github.com/Guitar-Sound-Processing/GSP/blob/main/gsp_daisy/MainLoop.md)
   -	Action Potentiometer modules
   -	Chain Profiles
 
