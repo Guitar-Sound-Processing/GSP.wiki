@@ -35,7 +35,7 @@ GSP has several software modules. These modules can be selected to achieve a des
 
   -	[GSP Command Decoder](https://github.com/Guitar-Sound-Processing/GSP/blob/main/gsp_daisy/Commands.md)
   -	[GSP Main Loop](https://github.com/Guitar-Sound-Processing/GSP/blob/main/gsp_daisy/MainLoop.md)
-  -	Action Potentiometer modules
-  -	Chain Profiles
+  -	[Action Potentiometer modules](https://github.com/Guitar-Sound-Processing/GSP/blob/main/gsp_daisy/ExprPedal.md)
+  -	[Chain Configuration](https://github.com/Guitar-Sound-Processing/GSP/blob/main/gsp_daisy/Chain.md)
 
 The Command Decoder read and interpret user commands to setup the effects and chains. Main Loop comprises coding to each effect in the chain. It has the main loop that provides ADC readings and DAC writings (from Daisy Seed libraries), as well as initialization of software modules and hardware. These two modules run on Daisy Seed only. Action Potentiometer and Chain Profiles runs off DS only. All modules will be described in proper documentation.
