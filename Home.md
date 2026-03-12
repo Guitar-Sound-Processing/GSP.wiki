@@ -42,4 +42,7 @@ The Command Decoder read and interpret user commands to setup the effects and ch
 
 ### 3. Hardware Modules
 
-GSP provides PCB layout for anyone who aims to build their own multi-effect platform. Current version of GSP is based in four small footprint boards
+GSP provides PCB layout for anyone who aims to build his own multi-effect platform. Current version of GSP is based in four small footprint boards:
+
+https://github.com/Guitar-Sound-Processing/GSP/blob/273ffbe8f29f10e2caaa0e4bba20eba8921631a6/hardware/GSP_boards.md
+
