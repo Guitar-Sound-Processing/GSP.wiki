@@ -39,3 +39,7 @@ GSP has several software modules. These modules can be selected to achieve a des
   -	[Chain Configuration](https://github.com/Guitar-Sound-Processing/GSP/blob/main/gsp_daisy/Chain.md)
 
 The Command Decoder read and interpret user commands to setup the effects and chains. Main Loop comprises coding to each effect in the chain. It has the main loop that provides ADC readings and DAC writings (from Daisy Seed libraries), as well as initialization of software modules and hardware. Action Potentiometer modules provide Expression Pedal linkage to some effects, while Chain Configuration consists in modules to include, exclude and change position of any effect on current Chain. All these modules run on Daisy Seed only.
+
+### 3. Hardware Modules
+
+GSP provides PCB layout for anyone who aims to build their own multi-effect platform. Current version of GSP is based in four small footprint boards
