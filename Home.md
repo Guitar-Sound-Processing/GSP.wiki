@@ -49,5 +49,7 @@ GSP provides PCB layout for anyone who aims to build his own multi-effect platfo
 - [ESP32 Shield](https://github.com/Guitar-Sound-Processing/GSP/blob/main/hardware/GSP_boards.md)
 - [Input and Output Board](https://github.com/Guitar-Sound-Processing/GSP/blob/main/hardware/GSP_boards.md)
 
+### 4. Application Software
 
+GPS can be easily configured by commands sent to Daisy Seed through Bluetooth by any smartphone with the GSP apk. You can find more information and a user's guide on this page.
 
