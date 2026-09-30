@@ -51,5 +51,4 @@ GSP provides PCB layout for anyone who aims to build his own multi-effect platfo
 
 ### 4. Application Software
 
-GPS can be easily configured by commands sent to Daisy Seed through Bluetooth by any smartphone with the GSP apk. You can find more information and a user's guide on this page.
-
+GPS can be easily configured by commands sent to Daisy Seed through Bluetooth by any smartphone with the GSP apk. You can find more information and a user's guide on [this page](https://github.com/Guitar-Sound-Processing/GSP/blob/main/gsp_application/app.md).
